@@ -1,6 +1,11 @@
-workspaceStorage/
-History/
-globalStorage/
-chatLanguageModels.json
-mcp.json
-
+# Track only portable configuration; ignore runtime data by default.
+/*
+!/.gitignore
+!/data/
+/data/*
+!/data/User/
+/data/User/*
+!/data/User/settings.json
+!/data/User/keybindings.json
+!/data/User/keybindings.json.d9ff9927.bak
+!/data/User/snippets/

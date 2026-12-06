@@ -1,0 +1,149 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "Ubuntu-22.04 (WSL)": {
+      "path": "C:\\Windows\\System32\\wsl.exe",
+      "args": ["-d", "Ubuntu-22.04"],
+      "cwd": "//wsl$/Ubuntu-22.04/home/ivan/dev"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Ubuntu-22.04 (WSL)",
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "bash",
+      "icon": "terminal-bash"
+    },
+    "zsh": {
+      "path": "zsh"
+    },
+    "fish": {
+      "path": "fish"
+    },
+    "tmux": {
+      "path": "tmux",
+      "icon": "terminal-tmux"
+    },
+    "pwsh": {
+      "path": "pwsh",
+      "icon": "terminal-powershell"
+    }
+  },
+  // чтобы на кириллицу не ругался
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  //
+  "files.autoSave": "afterDelay",
+  "remote.SSH.remotePlatform": {
+    "10.54.54.20": "linux",
+    "10.11.13.14": "linux",
+    "10.70.108.122": "linux",
+    "10.1.26.108": "linux",
+    "10.1.75.108": "linux",
+    "10.54.54.108": "linux"
+  },
+  "security.workspace.trust.untrustedFiles": "open",
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.colorTheme": "Dark+",
+  "database-client.autoSync": true,
+  "explorer.confirmDelete": false,
+  "files.exclude": {
+    "**./mypy_cache": true,
+    "**/__pycache__": true,
+    "**/.mypy_cache": true,
+    "**/.ruff_cache": true,
+    "**/.venv": true,
+    "**/venv": true
+  },
+  "window.zoomLevel": 2,
+  "editor.minimap.enabled": false,
+  "editor.renderWhitespace": "all",
+  "editor.fontSize": 13.0,
+  "editor.fontFamily": "JetBrainsMonoNL Nerd Font",
+  "editor.lineHeight": 16.2,
+  "chat.commandCenter.enabled": false,
+  "chat.experimental.enabled": false,
+  "chat.experimental.showChatView": false,
+  "chat.experimental.showWelcome": false,
+  "chat.agent.enabled": false,
+  "chat.checkpoints.enabled": false,
+  "projectManager.git.baseFolders": ["/home/ivan/job"],
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "ruff.configuration": "./ruff.toml",
+  "python.analysis.extraPaths": ["${workspaceFolder}/bybit"],
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.completeFunctionParens": false,
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "editor.fontLigatures": true,
+  "terminal.integrated.shellIntegration.enabled": false,
+  "explorer.confirmPasteNative": false,
+  "hediet.vscode-drawio.resizeImages": null,
+  "explorer.confirmDragAndDrop": false,
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "extensions.ignoreRecommendations": true,
+  "claudeCode.preferredLocation": "panel",
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "editor.codeLens": false,
+  "workbench.editorAssociations": {
+    "*.pdf": "default"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "**/.claude/settings.json",
+        "**/.claude/settings.local.json"
+      ],
+      "url": "https://json.schemastore.org/claude-code-settings.json"
+    }
+  ],
+  // mypy extension settings
+  "mypy-type-checker.args": [
+    "--config-file=mypy.ini"
+  ],
+  "mypy-type-checker.reportingScope": "workspace",
+  "mypy-type-checker.preferDaemon": false,
+  "mypy-type-checker.importStrategy": "fromEnvironment",
+  "gitlens.graph.details.location": "auto",
+  "projectManager.sortList": "Name",
+  "claudeCode.focusView": false,
+  "workbench.activityBar.location": "top",
+  "chatgpt.followUpQueueMode": "steer",
+  "chatgpt.localeOverride": "ru-RU",
+  "workbench.startupEditor": "none",
+}
