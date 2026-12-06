@@ -7,6 +7,8 @@ CODE ?= $(if $(wildcard /usr/share/code/bin/code),/usr/share/code/bin/code,code)
 USER_DATA_DIR ?= $(ROOT)/data
 EXTENSIONS_DIR ?= $(HOME)/.vscode/extensions
 EXTENSIONS_FILE ?= $(ROOT)/extensions.txt
+# Локально оставляем, но не включаем в переносимый набор при экспорте.
+EXPORT_EXCLUDE ?= anthropic.claude-code
 
 # Используем одну папку данных при запуске, экспорте и установке.
 CODE_ARGS = --user-data-dir "$(USER_DATA_DIR)" --extensions-dir "$(EXTENSIONS_DIR)"
@@ -49,7 +51,7 @@ extensions-export: ## 💾 Сохранить текущие расширени�
 	trap 'rm -f "$$installed" "$$output"' EXIT HUP INT TERM; \
 	"$(CODE)" $(CODE_ARGS) --list-extensions > "$$installed"; \
 	LC_ALL=C sort -u "$$installed" -o "$$installed"; \
-	awk -v installed_file="$$installed" -f "$(ROOT)/scripts/export-extensions.awk" "$(EXTENSIONS_FILE)" > "$$output"; \
+	awk -v installed_file="$$installed" -v excluded="$(EXPORT_EXCLUDE)" -f "$(ROOT)/scripts/export-extensions.awk" "$(EXTENSIONS_FILE)" > "$$output"; \
 	mv "$$output" "$(EXTENSIONS_FILE)"; \
 	printf 'Список обновлён: %s\nПроверь изменения: git diff -- extensions.txt\n' "$(EXTENSIONS_FILE)"
 

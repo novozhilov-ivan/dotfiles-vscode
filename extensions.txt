@@ -45,7 +45,6 @@ hediet.vscode-drawio                     # Редактор Draw.io
 # ИИ-помощники
 openai.chatgpt                          # Codex
 openai.codex-audio                      # Диктовка Codex
-anthropic.claude-code                   # Claude Code
 harshagarwal1012.claude-usage-bar         # Лимиты Claude Code
 
 # Язык и оформление
