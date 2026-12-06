@@ -1,0 +1,56 @@
+# Линтеры и форматирование
+charliermarsh.ruff                      # Python: линтер и форматирование
+ms-python.mypy-type-checker             # Python: проверка типов
+dbaeumer.vscode-eslint                  # JavaScript: линтер
+esbenp.prettier-vscode                   # Форматирование кода
+kennylong.kubernetes-yaml-formatter      # Форматирование YAML
+
+# Python
+ms-python.python                       # Поддержка Python
+ms-python.vscode-pylance                # Подсказки и анализ Python
+ms-python.debugpy                       # Отладка Python
+ms-python.vscode-python-envs            # Окружения Python
+kevinrose.vsc-python-indent             # Отступы Python
+
+# Веб и конфигурация
+vue.volar                              # Поддержка Vue
+bradlc.vscode-tailwindcss                # Подсказки Tailwind CSS
+wholroyd.jinja                          # Шаблоны Jinja
+redhat.vscode-yaml                      # Поддержка YAML
+tamasfe.even-better-toml                 # Поддержка TOML
+redhat.ansible                          # Поддержка Ansible
+mermade.openapi-lint                    # Проверка OpenAPI
+zoellner.openapi-preview                # Просмотр OpenAPI
+
+# Git и проекты
+eamodio.gitlens                         # История и авторство Git
+alefragnani.project-manager             # Переключение проектов
+
+# SSH и контейнеры
+ms-vscode-remote.remote-ssh              # Работа через SSH
+ms-vscode-remote.remote-ssh-edit         # Редактирование SSH-конфига
+ms-vscode.remote-explorer               # Удалённые подключения
+ms-azuretools.vscode-containers          # Управление контейнерами
+ms-azuretools.vscode-docker              # Интеграция Docker
+
+# Базы данных
+cweijan.dbclient-jdbc                   # Подключения JDBC
+cweijan.vscode-redis-client              # Клиент Redis
+
+# Диаграммы
+bierner.markdown-mermaid                # Mermaid в Markdown
+mermaidchart.vscode-mermaid-chart        # Редактор Mermaid
+hediet.vscode-drawio                     # Редактор Draw.io
+
+# ИИ-помощники
+openai.chatgpt                          # Codex
+openai.codex-audio                      # Диктовка Codex
+anthropic.claude-code                   # Claude Code
+harshagarwal1012.claude-usage-bar         # Лимиты Claude Code
+
+# Язык и оформление
+ms-ceintl.vscode-language-pack-ru        # Русский интерфейс
+narasimapandiyan.jetbrainsmono          # Набор JetBrains Mono
+
+# Локальные: не устанавливаются автоматически из Marketplace
+undefined_publisher.wallbash            # @local Цвета HyDE (Arch)

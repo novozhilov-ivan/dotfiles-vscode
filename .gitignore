@@ -1,6 +1,10 @@
 # Track only portable configuration; ignore runtime data by default.
 /*
 !/.gitignore
+!/Makefile
+!/README.md
+!/extensions.txt
+!/scripts/
 !/data/
 /data/*
 !/data/User/
